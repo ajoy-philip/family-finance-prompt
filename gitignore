@@ -1,0 +1,41 @@
+# Personal finance data: never commit these
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.pdf
+*.zip
+*.json
+*.sqlite
+*.db
+
+# Generated outputs (dashboards, games, workbooks)
+Our*.html
+*Money*.html
+*Amazon*.html
+Option*.html
+output/
+outputs/
+work/
+data/
+statements/
+uploads/
+
+# Screenshots and recordings
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+
+# Secrets
+.env
+*.key
+*.pem
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
